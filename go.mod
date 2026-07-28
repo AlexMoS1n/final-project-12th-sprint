@@ -1,4 +1,4 @@
-module github.com/Yandex-Practicum/42-docker-final
+module github.com/AlexMoS1n/final-project-12th-sprint
 
 go 1.22.0
 
